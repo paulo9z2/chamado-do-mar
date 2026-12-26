@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "com.paulo9z2.chamado_do_mar.mixin.client",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "FirstPersonHandsAndItemsMixin",
+    "AvatarRendererMixin",
+    "IsUsingItemMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

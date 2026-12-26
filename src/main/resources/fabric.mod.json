@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "chamado_do_mar",
+	"version": "${version}",
+	"name": "Chamado do Mar",
+	"description": "O tridente fica onde caiu ate voce chama-lo de volta. Inclui: arremesso carregado (mais forca e precisao), quatro modelos 3D (Poseidon/Voltron, Mjolnir, Stormbreaker e Percy/Poseidon dos filmes), channeling em qualquer clima, chunk loading cross-dimensao pelo tridente, Riptide com balde de agua, raio sob comando, sentinela de combate, raio player-safe, trilha de energia Poseidon no recall, modo solido (perfura blocos) e teleporte ate o tridente — tudo com toggles no menu in-game (/cmdm).",
+	"authors": [
+		"Paulo9z2",
+		"JARVIS",
+		"Buffy"
+	],
+	"contact": {},
+	"license": "MIT",
+	"icon": "assets/chamado_do_mar/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.paulo9z2.chamado_do_mar.ChamadoDoMar"
+		],
+		"client": [
+			"com.paulo9z2.chamado_do_mar.client.ChamadoDoMarClient"
+		]
+	},
+	"mixins": [
+		"chamado_do_mar.mixins.json",
+		{
+			"config": "chamado_do_mar.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.0",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	},
+	"recommends": {
+		"yet_another_config_lib_v3": ">=3.0.0"
+	}
+}

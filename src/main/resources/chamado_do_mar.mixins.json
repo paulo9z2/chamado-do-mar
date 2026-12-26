@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "package": "com.paulo9z2.chamado_do_mar.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "ThrownTridentMixin",
+    "AbstractArrowAccessor",
+    "AbstractArrowMixin",
+    "TridentAccessor",
+    "TridentItemMixin",
+    "EnchantmentHelperMixin",
+    "LivingEntityAccessor",
+    "LivingEntityMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

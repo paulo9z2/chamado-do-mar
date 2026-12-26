@@ -1,0 +1,1304 @@
+{
+ "texture_size": [
+  64,
+  64
+ ],
+ "textures": {
+  "trident": "chamado_do_mar:item/trident_loyal",
+  "particle": "minecraft:item/trident"
+ },
+ "elements": [
+  {
+   "name": "pommel",
+   "from": [
+    7.0,
+    1.0,
+    7.0
+   ],
+   "to": [
+    9.0,
+    2.6,
+    9.0
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      12.25,
+      0.5,
+      12.75,
+      1.0
+     ],
+     "texture": "#trident"
+    },
+    "down": {
+     "uv": [
+      12.75,
+      0.5,
+      13.25,
+      1.0
+     ],
+     "texture": "#trident"
+    },
+    "east": {
+     "uv": [
+      11.75,
+      1.0,
+      12.25,
+      1.5
+     ],
+     "texture": "#trident"
+    },
+    "north": {
+     "uv": [
+      12.25,
+      1.0,
+      12.75,
+      1.5
+     ],
+     "texture": "#trident"
+    },
+    "west": {
+     "uv": [
+      12.75,
+      1.0,
+      13.25,
+      1.5
+     ],
+     "texture": "#trident"
+    },
+    "south": {
+     "uv": [
+      13.25,
+      1.0,
+      13.75,
+      1.5
+     ],
+     "texture": "#trident"
+    }
+   },
+   "rotation": {
+    "origin": [
+     8.0,
+     1.8,
+     8.0
+    ],
+    "axis": "z",
+    "angle": 45
+   }
+  },
+  {
+   "name": "shaft_lo",
+   "from": [
+    7.3,
+    2.6,
+    7.3
+   ],
+   "to": [
+    8.7,
+    8.0,
+    8.7
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      0.75,
+      0.5,
+      1.25,
+      1.0
+     ],
+     "texture": "#trident"
+    },
+    "down": {
+     "uv": [
+      1.25,
+      0.5,
+      1.75,
+      1.0
+     ],
+     "texture": "#trident"
+    },
+    "east": {
+     "uv": [
+      0.25,
+      1.0,
+      0.75,
+      2.5
+     ],
+     "texture": "#trident"
+    },
+    "north": {
+     "uv": [
+      0.75,
+      1.0,
+      1.25,
+      2.5
+     ],
+     "texture": "#trident"
+    },
+    "west": {
+     "uv": [
+      1.25,
+      1.0,
+      1.75,
+      2.5
+     ],
+     "texture": "#trident"
+    },
+    "south": {
+     "uv": [
+      1.75,
+      1.0,
+      2.25,
+      2.5
+     ],
+     "texture": "#trident"
+    }
+   }
+  },
+  {
+   "name": "band_lo",
+   "from": [
+    7.0,
+    5.8,
+    7.0
+   ],
+   "to": [
+    9.0,
+    6.8,
+    9.0
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      10.0,
+      2.75,
+      10.5,
+      3.25
+     ],
+     "texture": "#trident"
+    },
+    "down": {
+     "uv": [
+      10.5,
+      2.75,
+      11.0,
+      3.25
+     ],
+     "texture": "#trident"
+    },
+    "east": {
+     "uv": [
+      9.5,
+      3.25,
+      10.0,
+      3.5
+     ],
+     "texture": "#trident"
+    },
+    "north": {
+     "uv": [
+      10.0,
+      3.25,
+      10.5,
+      3.5
+     ],
+     "texture": "#trident"
+    },
+    "west": {
+     "uv": [
+      10.5,
+      3.25,
+      11.0,
+      3.5
+     ],
+     "texture": "#trident"
+    },
+    "south": {
+     "uv": [
+      11.0,
+      3.25,
+      11.5,
+      3.5
+     ],
+     "texture": "#trident"
+    }
+   }
+  },
+  {
+   "name": "shaft_mi",
+   "from": [
+    7.3,
+    8.0,
+    7.3
+   ],
+   "to": [
+    8.7,
+    12.5,
+    8.7
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      3.0,
+      0.5,
+      3.5,
+      1.0
+     ],
+     "texture": "#trident"
+    },
+    "down": {
+     "uv": [
+      3.5,
+      0.5,
+      4.0,
+      1.0
+     ],
+     "texture": "#trident"
+    },
+    "east": {
+     "uv": [
+      2.5,
+      1.0,
+      3.0,
+      2.25
+     ],
+     "texture": "#trident"
+    },
+    "north": {
+     "uv": [
+      3.0,
+      1.0,
+      3.5,
+      2.25
+     ],
+     "texture": "#trident"
+    },
+    "west": {
+     "uv": [
+      3.5,
+      1.0,
+      4.0,
+      2.25
+     ],
+     "texture": "#trident"
+    },
+    "south": {
+     "uv": [
+      4.0,
+      1.0,
+      4.5,
+      2.25
+     ],
+     "texture": "#trident"
+    }
+   }
+  },
+  {
+   "name": "band_hi",
+   "from": [
+    7.0,
+    11.2,
+    7.0
+   ],
+   "to": [
+    9.0,
+    12.2,
+    9.0
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      10.0,
+      2.75,
+      10.5,
+      3.25
+     ],
+     "texture": "#trident"
+    },
+    "down": {
+     "uv": [
+      10.5,
+      2.75,
+      11.0,
+      3.25
+     ],
+     "texture": "#trident"
+    },
+    "east": {
+     "uv": [
+      9.5,
+      3.25,
+      10.0,
+      3.5
+     ],
+     "texture": "#trident"
+    },
+    "north": {
+     "uv": [
+      10.0,
+      3.25,
+      10.5,
+      3.5
+     ],
+     "texture": "#trident"
+    },
+    "west": {
+     "uv": [
+      10.5,
+      3.25,
+      11.0,
+      3.5
+     ],
+     "texture": "#trident"
+    },
+    "south": {
+     "uv": [
+      11.0,
+      3.25,
+      11.5,
+      3.5
+     ],
+     "texture": "#trident"
+    }
+   }
+  },
+  {
+   "name": "shaft_hi",
+   "from": [
+    7.3,
+    12.5,
+    7.3
+   ],
+   "to": [
+    8.7,
+    16.5,
+    8.7
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      6.5,
+      0.5,
+      7.0,
+      1.0
+     ],
+     "texture": "#trident"
+    },
+    "down": {
+     "uv": [
+      7.0,
+      0.5,
+      7.5,
+      1.0
+     ],
+     "texture": "#trident"
+    },
+    "east": {
+     "uv": [
+      6.0,
+      1.0,
+      6.5,
+      2.0
+     ],
+     "texture": "#trident"
+    },
+    "north": {
+     "uv": [
+      6.5,
+      1.0,
+      7.0,
+      2.0
+     ],
+     "texture": "#trident"
+    },
+    "west": {
+     "uv": [
+      7.0,
+      1.0,
+      7.5,
+      2.0
+     ],
+     "texture": "#trident"
+    },
+    "south": {
+     "uv": [
+      7.5,
+      1.0,
+      8.0,
+      2.0
+     ],
+     "texture": "#trident"
+    }
+   }
+  },
+  {
+   "name": "ring",
+   "from": [
+    6.9,
+    16.5,
+    6.9
+   ],
+   "to": [
+    9.1,
+    17.7,
+    9.1
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      1.0,
+      2.75,
+      1.75,
+      3.5
+     ],
+     "texture": "#trident"
+    },
+    "down": {
+     "uv": [
+      1.75,
+      2.75,
+      2.5,
+      3.5
+     ],
+     "texture": "#trident"
+    },
+    "east": {
+     "uv": [
+      0.25,
+      3.5,
+      1.0,
+      4.0
+     ],
+     "texture": "#trident"
+    },
+    "north": {
+     "uv": [
+      1.0,
+      3.5,
+      1.75,
+      4.0
+     ],
+     "texture": "#trident"
+    },
+    "west": {
+     "uv": [
+      1.75,
+      3.5,
+      2.5,
+      4.0
+     ],
+     "texture": "#trident"
+    },
+    "south": {
+     "uv": [
+      2.5,
+      3.5,
+      3.25,
+      4.0
+     ],
+     "texture": "#trident"
+    }
+   },
+   "light_emission": 6
+  },
+  {
+   "name": "guard",
+   "from": [
+    5.6,
+    17.7,
+    7.3
+   ],
+   "to": [
+    10.4,
+    19.1,
+    8.7
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      4.0,
+      2.75,
+      5.25,
+      3.25
+     ],
+     "texture": "#trident"
+    },
+    "down": {
+     "uv": [
+      5.25,
+      2.75,
+      5.75,
+      3.25
+     ],
+     "texture": "#trident"
+    },
+    "east": {
+     "uv": [
+      3.5,
+      3.25,
+      4.0,
+      3.75
+     ],
+     "texture": "#trident"
+    },
+    "north": {
+     "uv": [
+      4.0,
+      3.25,
+      5.25,
+      3.75
+     ],
+     "texture": "#trident"
+    },
+    "west": {
+     "uv": [
+      5.25,
+      3.25,
+      5.75,
+      3.75
+     ],
+     "texture": "#trident"
+    },
+    "south": {
+     "uv": [
+      5.75,
+      3.25,
+      7.0,
+      3.75
+     ],
+     "texture": "#trident"
+    }
+   },
+   "light_emission": 3
+  },
+  {
+   "name": "collar_a",
+   "from": [
+    6.8,
+    19.1,
+    6.8
+   ],
+   "to": [
+    9.2,
+    20.9,
+    9.2
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      1.0,
+      4.25,
+      1.75,
+      5.0
+     ],
+     "texture": "#trident"
+    },
+    "down": {
+     "uv": [
+      1.75,
+      4.25,
+      2.5,
+      5.0
+     ],
+     "texture": "#trident"
+    },
+    "east": {
+     "uv": [
+      0.25,
+      5.0,
+      1.0,
+      5.5
+     ],
+     "texture": "#trident"
+    },
+    "north": {
+     "uv": [
+      1.0,
+      5.0,
+      1.75,
+      5.5
+     ],
+     "texture": "#trident"
+    },
+    "west": {
+     "uv": [
+      1.75,
+      5.0,
+      2.5,
+      5.5
+     ],
+     "texture": "#trident"
+    },
+    "south": {
+     "uv": [
+      2.5,
+      5.0,
+      3.25,
+      5.5
+     ],
+     "texture": "#trident"
+    }
+   }
+  },
+  {
+   "name": "collar_b",
+   "from": [
+    7.3,
+    19.1,
+    7.3
+   ],
+   "to": [
+    8.7,
+    21.7,
+    8.7
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      8.75,
+      0.5,
+      9.25,
+      1.0
+     ],
+     "texture": "#trident"
+    },
+    "down": {
+     "uv": [
+      9.25,
+      0.5,
+      9.75,
+      1.0
+     ],
+     "texture": "#trident"
+    },
+    "east": {
+     "uv": [
+      8.25,
+      1.0,
+      8.75,
+      1.75
+     ],
+     "texture": "#trident"
+    },
+    "north": {
+     "uv": [
+      8.75,
+      1.0,
+      9.25,
+      1.75
+     ],
+     "texture": "#trident"
+    },
+    "west": {
+     "uv": [
+      9.25,
+      1.0,
+      9.75,
+      1.75
+     ],
+     "texture": "#trident"
+    },
+    "south": {
+     "uv": [
+      9.75,
+      1.0,
+      10.25,
+      1.75
+     ],
+     "texture": "#trident"
+    }
+   }
+  },
+  {
+   "name": "spike_lo",
+   "from": [
+    7.25,
+    21.7,
+    7.25
+   ],
+   "to": [
+    8.75,
+    23.6,
+    8.75
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      7.75,
+      2.75,
+      8.25,
+      3.25
+     ],
+     "texture": "#trident"
+    },
+    "down": {
+     "uv": [
+      8.25,
+      2.75,
+      8.75,
+      3.25
+     ],
+     "texture": "#trident"
+    },
+    "east": {
+     "uv": [
+      7.25,
+      3.25,
+      7.75,
+      3.75
+     ],
+     "texture": "#trident"
+    },
+    "north": {
+     "uv": [
+      7.75,
+      3.25,
+      8.25,
+      3.75
+     ],
+     "texture": "#trident"
+    },
+    "west": {
+     "uv": [
+      8.25,
+      3.25,
+      8.75,
+      3.75
+     ],
+     "texture": "#trident"
+    },
+    "south": {
+     "uv": [
+      8.75,
+      3.25,
+      9.25,
+      3.75
+     ],
+     "texture": "#trident"
+    }
+   },
+   "light_emission": 15
+  },
+  {
+   "name": "spike_hi",
+   "from": [
+    7.5,
+    23.6,
+    7.5
+   ],
+   "to": [
+    8.5,
+    26.6,
+    8.5
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      10.75,
+      0.5,
+      11.0,
+      0.75
+     ],
+     "texture": "#trident"
+    },
+    "down": {
+     "uv": [
+      11.0,
+      0.5,
+      11.25,
+      0.75
+     ],
+     "texture": "#trident"
+    },
+    "east": {
+     "uv": [
+      10.5,
+      0.75,
+      10.75,
+      1.5
+     ],
+     "texture": "#trident"
+    },
+    "north": {
+     "uv": [
+      10.75,
+      0.75,
+      11.0,
+      1.5
+     ],
+     "texture": "#trident"
+    },
+    "west": {
+     "uv": [
+      11.0,
+      0.75,
+      11.25,
+      1.5
+     ],
+     "texture": "#trident"
+    },
+    "south": {
+     "uv": [
+      11.25,
+      0.75,
+      11.5,
+      1.5
+     ],
+     "texture": "#trident"
+    }
+   },
+   "light_emission": 15
+  },
+  {
+   "name": "prong_l",
+   "from": [
+    5.45,
+    20.0,
+    7.55
+   ],
+   "to": [
+    6.45,
+    25.0,
+    8.45
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      5.0,
+      0.5,
+      5.25,
+      0.75
+     ],
+     "texture": "#trident"
+    },
+    "down": {
+     "uv": [
+      5.25,
+      0.5,
+      5.5,
+      0.75
+     ],
+     "texture": "#trident"
+    },
+    "east": {
+     "uv": [
+      4.75,
+      0.75,
+      5.0,
+      2.0
+     ],
+     "texture": "#trident"
+    },
+    "north": {
+     "uv": [
+      5.0,
+      0.75,
+      5.25,
+      2.0
+     ],
+     "texture": "#trident"
+    },
+    "west": {
+     "uv": [
+      5.25,
+      0.75,
+      5.5,
+      2.0
+     ],
+     "texture": "#trident"
+    },
+    "south": {
+     "uv": [
+      5.5,
+      0.75,
+      5.75,
+      2.0
+     ],
+     "texture": "#trident"
+    }
+   },
+   "rotation": {
+    "origin": [
+     5.95,
+     20.6,
+     8.0
+    ],
+    "axis": "z",
+    "angle": 30
+   },
+   "light_emission": 15
+  },
+  {
+   "name": "prong_r",
+   "from": [
+    9.55,
+    20.0,
+    7.55
+   ],
+   "to": [
+    10.55,
+    25.0,
+    8.45
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      5.0,
+      0.5,
+      5.25,
+      0.75
+     ],
+     "texture": "#trident"
+    },
+    "down": {
+     "uv": [
+      5.25,
+      0.5,
+      5.5,
+      0.75
+     ],
+     "texture": "#trident"
+    },
+    "east": {
+     "uv": [
+      4.75,
+      0.75,
+      5.0,
+      2.0
+     ],
+     "texture": "#trident"
+    },
+    "north": {
+     "uv": [
+      5.0,
+      0.75,
+      5.25,
+      2.0
+     ],
+     "texture": "#trident"
+    },
+    "west": {
+     "uv": [
+      5.25,
+      0.75,
+      5.5,
+      2.0
+     ],
+     "texture": "#trident"
+    },
+    "south": {
+     "uv": [
+      5.5,
+      0.75,
+      5.75,
+      2.0
+     ],
+     "texture": "#trident"
+    }
+   },
+   "rotation": {
+    "origin": [
+     10.05,
+     20.6,
+     8.0
+    ],
+    "axis": "z",
+    "angle": -30
+   },
+   "light_emission": 15
+  },
+  {
+   "name": "prong_tip_l",
+   "from": [
+    5.7,
+    25.0,
+    7.7
+   ],
+   "to": [
+    6.2,
+    27.0,
+    8.3
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      14.25,
+      0.5,
+      14.5,
+      0.75
+     ],
+     "texture": "#trident"
+    },
+    "down": {
+     "uv": [
+      14.5,
+      0.5,
+      14.75,
+      0.75
+     ],
+     "texture": "#trident"
+    },
+    "east": {
+     "uv": [
+      14.0,
+      0.75,
+      14.25,
+      1.25
+     ],
+     "texture": "#trident"
+    },
+    "north": {
+     "uv": [
+      14.25,
+      0.75,
+      14.5,
+      1.25
+     ],
+     "texture": "#trident"
+    },
+    "west": {
+     "uv": [
+      14.5,
+      0.75,
+      14.75,
+      1.25
+     ],
+     "texture": "#trident"
+    },
+    "south": {
+     "uv": [
+      14.75,
+      0.75,
+      15.0,
+      1.25
+     ],
+     "texture": "#trident"
+    }
+   },
+   "rotation": {
+    "origin": [
+     5.95,
+     25.6,
+     8.0
+    ],
+    "axis": "z",
+    "angle": 30
+   },
+   "light_emission": 15
+  },
+  {
+   "name": "prong_tip_r",
+   "from": [
+    9.8,
+    25.0,
+    7.7
+   ],
+   "to": [
+    10.3,
+    27.0,
+    8.3
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      14.25,
+      0.5,
+      14.5,
+      0.75
+     ],
+     "texture": "#trident"
+    },
+    "down": {
+     "uv": [
+      14.5,
+      0.5,
+      14.75,
+      0.75
+     ],
+     "texture": "#trident"
+    },
+    "east": {
+     "uv": [
+      14.0,
+      0.75,
+      14.25,
+      1.25
+     ],
+     "texture": "#trident"
+    },
+    "north": {
+     "uv": [
+      14.25,
+      0.75,
+      14.5,
+      1.25
+     ],
+     "texture": "#trident"
+    },
+    "west": {
+     "uv": [
+      14.5,
+      0.75,
+      14.75,
+      1.25
+     ],
+     "texture": "#trident"
+    },
+    "south": {
+     "uv": [
+      14.75,
+      0.75,
+      15.0,
+      1.25
+     ],
+     "texture": "#trident"
+    }
+   },
+   "rotation": {
+    "origin": [
+     10.05,
+     25.6,
+     8.0
+    ],
+    "axis": "z",
+    "angle": -30
+   },
+   "light_emission": 15
+  }
+ ],
+ "display": {
+  "thirdperson_righthand": {
+   "rotation": [
+    0,
+    -120,
+    0
+   ],
+   "translation": [
+    0,
+    -2.75,
+    2
+   ]
+  },
+  "thirdperson_lefthand": {
+   "rotation": [
+    0,
+    -120,
+    0
+   ],
+   "translation": [
+    0,
+    -2.75,
+    2
+   ]
+  },
+  "firstperson_righthand": {
+   "rotation": [
+    -25,
+    -80,
+    0
+   ],
+   "translation": [
+    5,
+    -3.25,
+    0
+   ],
+   "scale": [
+    0.8,
+    0.8,
+    0.8
+   ]
+  },
+  "firstperson_lefthand": {
+   "rotation": [
+    -25,
+    90,
+    0
+   ],
+   "translation": [
+    5,
+    -3.25,
+    0
+   ],
+   "scale": [
+    0.8,
+    0.8,
+    0.8
+   ]
+  },
+  "ground": {
+   "rotation": [
+    -3,
+    3.87,
+    75.39
+   ],
+   "translation": [
+    1.75,
+    0.25,
+    1.25
+   ],
+   "scale": [
+    0.6,
+    0.6,
+    0.6
+   ]
+  },
+  "gui": {
+   "rotation": [
+    27,
+    30,
+    -51
+   ],
+   "translation": [
+    -3.75,
+    -3.75,
+    0
+   ],
+   "scale": [
+    0.6,
+    0.6,
+    0.6
+   ]
+  },
+  "head": {
+   "translation": [
+    0,
+    -4.25,
+    -5.25
+   ]
+  },
+  "fixed": {
+   "rotation": [
+    0,
+    0,
+    45
+   ],
+   "translation": [
+    4.25,
+    -4.25,
+    0
+   ],
+   "scale": [
+    0.75,
+    0.75,
+    0.75
+   ]
+  },
+  "on_shelf": {
+   "rotation": [
+    0.25,
+    7,
+    24
+   ],
+   "translation": [
+    2.5,
+    0,
+    -1.75
+   ],
+   "scale": [
+    0.8,
+    0.8,
+    0.8
+   ]
+  }
+ }
+}
